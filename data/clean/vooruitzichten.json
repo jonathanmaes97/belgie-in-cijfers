@@ -3,17 +3,17 @@
   "jaren": [
    {
     "jaar": 2026,
-    "cpi": 103.72666666666669,
-    "inflatie": 3.728395473257917,
-    "gezondheidsindex": 103.33083333333333,
-    "gezondheid_groei": 3.321362208464218
+    "cpi": 103.65583333333335,
+    "inflatie": 3.6575609593493263,
+    "gezondheidsindex": 103.29166666666664,
+    "gezondheid_groei": 3.282199131746233
    },
    {
     "jaar": 2027,
-    "cpi": 108.25333333333334,
-    "inflatie": 4.364033678256951,
-    "gezondheidsindex": 107.97916666666667,
-    "gezondheid_groei": 4.498495931353186
+    "cpi": 107.825,
+    "inflatie": 4.022124498540824,
+    "gezondheidsindex": 107.63416666666667,
+    "gezondheid_groei": 4.2041145623235465
    }
   ],
   "maanden": [
@@ -119,141 +119,141 @@
    },
    {
     "maand": "2026-11",
-    "cpi": 106.28,
-    "inflatie": 5.57,
-    "gezondheidsindex": 105.69,
-    "gezondheid_groei": 4.98,
-    "afgevlakt": 102.32,
+    "cpi": 105.79,
+    "inflatie": 5.09,
+    "gezondheidsindex": 105.41,
+    "gezondheid_groei": 4.7,
+    "afgevlakt": 102.25,
+    "spilindex": 102.29,
+    "vooruitzicht": false
+   },
+   {
+    "maand": "2026-12",
+    "cpi": 106.4,
+    "inflatie": 5.63,
+    "gezondheidsindex": 106.07,
+    "gezondheid_groei": 5.21,
+    "afgevlakt": 102.88,
     "spilindex": 102.29,
     "vooruitzicht": true
    },
    {
-    "maand": "2026-12",
-    "cpi": 106.76,
-    "inflatie": 5.99,
-    "gezondheidsindex": 106.26,
-    "gezondheid_groei": 5.4,
-    "afgevlakt": 103.0,
-    "spilindex": 104.34,
-    "vooruitzicht": true
-   },
-   {
     "maand": "2027-01",
-    "cpi": 107.43,
-    "inflatie": 6.19,
-    "gezondheidsindex": 106.95,
-    "gezondheid_groei": 5.55,
-    "afgevlakt": 103.78,
+    "cpi": 107.02,
+    "inflatie": 5.78,
+    "gezondheidsindex": 106.67,
+    "gezondheid_groei": 5.27,
+    "afgevlakt": 103.59,
     "spilindex": 104.34,
     "vooruitzicht": true
    },
    {
     "maand": "2027-02",
-    "cpi": 107.71,
-    "inflatie": 5.89,
-    "gezondheidsindex": 107.27,
-    "gezondheid_groei": 5.33,
-    "afgevlakt": 104.41,
+    "cpi": 107.29,
+    "inflatie": 5.48,
+    "gezondheidsindex": 106.98,
+    "gezondheid_groei": 5.05,
+    "afgevlakt": 104.16,
     "spilindex": 104.34,
     "vooruitzicht": true
    },
    {
     "maand": "2027-03",
-    "cpi": 107.64,
-    "inflatie": 5.7,
-    "gezondheidsindex": 107.31,
-    "gezondheid_groei": 5.59,
+    "cpi": 107.18,
+    "inflatie": 5.24,
+    "gezondheidsindex": 106.95,
+    "gezondheid_groei": 5.23,
+    "afgevlakt": 104.53,
+    "spilindex": 104.34,
+    "vooruitzicht": true
+   },
+   {
+    "maand": "2027-04",
+    "cpi": 107.44,
+    "inflatie": 3.97,
+    "gezondheidsindex": 107.2,
+    "gezondheid_groei": 4.31,
     "afgevlakt": 104.81,
     "spilindex": 106.43,
     "vooruitzicht": true
    },
    {
-    "maand": "2027-04",
-    "cpi": 107.88,
-    "inflatie": 4.39,
-    "gezondheidsindex": 107.55,
-    "gezondheid_groei": 4.65,
-    "afgevlakt": 105.12,
-    "spilindex": 106.43,
-    "vooruitzicht": true
-   },
-   {
     "maand": "2027-05",
-    "cpi": 108.08,
-    "inflatie": 4.67,
-    "gezondheidsindex": 107.78,
-    "gezondheid_groei": 4.96,
-    "afgevlakt": 105.33,
+    "cpi": 107.61,
+    "inflatie": 4.21,
+    "gezondheidsindex": 107.39,
+    "gezondheid_groei": 4.58,
+    "afgevlakt": 104.99,
     "spilindex": 106.43,
     "vooruitzicht": true
    },
    {
     "maand": "2027-06",
-    "cpi": 108.05,
-    "inflatie": 4.95,
-    "gezondheidsindex": 107.76,
-    "gezondheid_groei": 5.04,
-    "afgevlakt": 105.45,
+    "cpi": 107.63,
+    "inflatie": 4.55,
+    "gezondheidsindex": 107.42,
+    "gezondheid_groei": 4.71,
+    "afgevlakt": 105.1,
     "spilindex": 106.43,
     "vooruitzicht": true
    },
    {
     "maand": "2027-07",
-    "cpi": 108.48,
-    "inflatie": 4.71,
-    "gezondheidsindex": 108.25,
-    "gezondheid_groei": 4.85,
-    "afgevlakt": 105.68,
+    "cpi": 108.06,
+    "inflatie": 4.31,
+    "gezondheidsindex": 107.91,
+    "gezondheid_groei": 4.52,
+    "afgevlakt": 105.33,
     "spilindex": 106.43,
     "vooruitzicht": true
    },
    {
     "maand": "2027-08",
-    "cpi": 108.46,
-    "inflatie": 4.28,
-    "gezondheidsindex": 108.22,
-    "gezondheid_groei": 4.57,
-    "afgevlakt": 105.84,
+    "cpi": 108.04,
+    "inflatie": 3.87,
+    "gezondheidsindex": 107.87,
+    "gezondheid_groei": 4.23,
+    "afgevlakt": 105.49,
     "spilindex": 106.43,
     "vooruitzicht": true
    },
    {
     "maand": "2027-09",
-    "cpi": 108.34,
-    "inflatie": 3.75,
-    "gezondheidsindex": 108.19,
-    "gezondheid_groei": 4.27,
-    "afgevlakt": 105.94,
+    "cpi": 107.93,
+    "inflatie": 3.36,
+    "gezondheidsindex": 107.84,
+    "gezondheid_groei": 3.93,
+    "afgevlakt": 105.6,
     "spilindex": 106.43,
     "vooruitzicht": true
    },
    {
     "maand": "2027-10",
-    "cpi": 108.65,
-    "inflatie": 3.11,
-    "gezondheidsindex": 108.45,
-    "gezondheid_groei": 3.6,
-    "afgevlakt": 106.11,
+    "cpi": 108.22,
+    "inflatie": 2.7,
+    "gezondheidsindex": 108.08,
+    "gezondheid_groei": 3.25,
+    "afgevlakt": 105.77,
     "spilindex": 106.43,
     "vooruitzicht": true
    },
    {
     "maand": "2027-11",
-    "cpi": 109.1,
-    "inflatie": 2.65,
-    "gezondheidsindex": 108.93,
-    "gezondheid_groei": 3.07,
-    "afgevlakt": 106.28,
+    "cpi": 108.67,
+    "inflatie": 2.72,
+    "gezondheidsindex": 108.57,
+    "gezondheid_groei": 3.0,
+    "afgevlakt": 105.93,
     "spilindex": 106.43,
     "vooruitzicht": true
    },
    {
     "maand": "2027-12",
-    "cpi": 109.22,
-    "inflatie": 2.3,
-    "gezondheidsindex": 109.09,
-    "gezondheid_groei": 2.66,
-    "afgevlakt": 106.49,
+    "cpi": 108.81,
+    "inflatie": 2.27,
+    "gezondheidsindex": 108.73,
+    "gezondheid_groei": 2.51,
+    "afgevlakt": 106.14,
     "spilindex": 106.43,
     "vooruitzicht": true
    }
@@ -265,24 +265,19 @@
     "spilindex": 100.28
    },
    {
-    "maand": "2026-11",
+    "maand": "2026-12",
     "vooruitzicht": true,
     "spilindex": 102.29
    },
    {
-    "maand": "2027-02",
+    "maand": "2027-03",
     "vooruitzicht": true,
     "spilindex": 104.34
-   },
-   {
-    "maand": "2027-12",
-    "vooruitzicht": true,
-    "spilindex": 106.43
    }
   ],
-  "laatste_gemeten": "2026-10",
+  "laatste_gemeten": "2026-11",
   "kleur_uit_bestand": true,
-  "gepubliceerd": "2026-11-03",
+  "gepubliceerd": "2026-12-01",
   "bron": "https://www.plan.be/sites/default/files/documents/DATA_FOR_Inflation.xlsx",
   "pagina": "https://www.plan.be/nl/data/indexcijfer-der-consumptieprijzen"
  },
@@ -505,5 +500,5 @@
   "bron": "https://www.plan.be/sites/default/files/documents/FOR_BE_NL.xlsx",
   "pagina": "https://www.plan.be/nl/data/vooruitzichten-van-verschillende-instellingen-voor"
  },
- "opgehaald": "2026-12-01T00:23:25+00:00"
+ "opgehaald": "2026-12-01T23:59:48+00:00"
 }
