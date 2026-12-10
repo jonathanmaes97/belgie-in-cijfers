@@ -1,5 +1,17 @@
 [
  {
+  "datum": "2026-12-10T20:59:58+00:00",
+  "herzieningen": [
+   {
+    "indicator": "treinstiptheid",
+    "geo": "BE",
+    "jaar": 2026,
+    "oud": 92.9374,
+    "nieuw": 92.689
+   }
+  ]
+ },
+ {
   "datum": "2026-11-20T14:08:49+00:00",
   "herzieningen": [
    {
