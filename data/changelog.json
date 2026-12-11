@@ -1,5 +1,38 @@
 [
  {
+  "datum": "2026-12-11T04:47:28+00:00",
+  "herzieningen": [
+   {
+    "indicator": "werkzaamheidsgraad",
+    "geo": "EU27_2020",
+    "jaar": 2024,
+    "oud": 75.7,
+    "nieuw": 75.8
+   },
+   {
+    "indicator": "werkzaamheid_55_64",
+    "geo": "FR",
+    "jaar": 2024,
+    "oud": 60.3,
+    "nieuw": 60.4
+   },
+   {
+    "indicator": "diploma_hoger_onderwijs",
+    "geo": "FR",
+    "jaar": 2023,
+    "oud": 51.9,
+    "nieuw": 52.1
+   },
+   {
+    "indicator": "diploma_hoger_onderwijs",
+    "geo": "FR",
+    "jaar": 2024,
+    "oud": 53.1,
+    "nieuw": 53.3
+   }
+  ]
+ },
+ {
   "datum": "2026-12-10T20:59:58+00:00",
   "herzieningen": [
    {
