@@ -1,5 +1,38 @@
 [
  {
+  "datum": "2026-12-11T22:06:58+00:00",
+  "herzieningen": [
+   {
+    "indicator": "hernieuwbare_energie",
+    "geo": "DE",
+    "jaar": 2025,
+    "oud": 23.9,
+    "nieuw": 24.357
+   },
+   {
+    "indicator": "hernieuwbare_energie",
+    "geo": "EU27_2020",
+    "jaar": 2025,
+    "oud": 26.2,
+    "nieuw": 26.697
+   },
+   {
+    "indicator": "hernieuwbare_energie",
+    "geo": "LU",
+    "jaar": 2025,
+    "oud": 20.2,
+    "nieuw": 20.588
+   },
+   {
+    "indicator": "hernieuwbare_energie",
+    "geo": "NL",
+    "jaar": 2025,
+    "oud": 22.7,
+    "nieuw": 22.865
+   }
+  ]
+ },
+ {
   "datum": "2026-12-11T04:47:28+00:00",
   "herzieningen": [
    {
