@@ -1,5 +1,45 @@
 [
  {
+  "datum": "2026-12-14T02:40:19+00:00",
+  "herzieningen": [
+   {
+    "indicator": "autos_per_1000",
+    "geo": "EU27_2020",
+    "jaar": 2023,
+    "oud": 570.0,
+    "nieuw": 569.0
+   },
+   {
+    "indicator": "autos_per_1000",
+    "geo": "EU27_2020",
+    "jaar": 2025,
+    "oud": 584.0,
+    "nieuw": 583.0
+   },
+   {
+    "indicator": "autos_per_1000",
+    "geo": "FR",
+    "jaar": 2022,
+    "oud": 569.0,
+    "nieuw": 570.0
+   },
+   {
+    "indicator": "autos_per_1000",
+    "geo": "FR",
+    "jaar": 2024,
+    "oud": 577.0,
+    "nieuw": 578.0
+   },
+   {
+    "indicator": "autos_per_1000",
+    "geo": "FR",
+    "jaar": 2025,
+    "oud": 578.0,
+    "nieuw": 561.0
+   }
+  ]
+ },
+ {
   "datum": "2026-12-11T22:06:58+00:00",
   "herzieningen": [
    {
