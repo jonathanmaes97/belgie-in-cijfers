@@ -1,5 +1,17 @@
 [
  {
+  "datum": "2026-12-16T01:22:23+00:00",
+  "herzieningen": [
+   {
+    "indicator": "bbp_per_inwoner",
+    "geo": "BE",
+    "jaar": 2025,
+    "oud": 53840.0,
+    "nieuw": 53810.0
+   }
+  ]
+ },
+ {
   "datum": "2026-12-14T02:40:19+00:00",
   "herzieningen": [
    {
