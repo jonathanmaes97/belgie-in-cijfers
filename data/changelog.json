@@ -1,5 +1,31 @@
 [
  {
+  "datum": "2026-12-17T11:47:00+00:00",
+  "herzieningen": [
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "EU27_2020",
+    "jaar": 2023,
+    "oud": 2760944.067,
+    "nieuw": 2760944.629
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "EU27_2020",
+    "jaar": 2024,
+    "oud": 2828415.907,
+    "nieuw": 2828418.29
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "LU",
+    "jaar": 2024,
+    "oud": 2742.336,
+    "nieuw": 2743.858
+   }
+  ]
+ },
+ {
   "datum": "2026-12-16T01:22:23+00:00",
   "herzieningen": [
    {

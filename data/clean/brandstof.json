@@ -146,9 +146,9 @@
     ]
    ],
    "nu": {
-    "waarde": 1.799,
-    "geldig_vanaf": "2026-12-17",
-    "lijst": "2026/242"
+    "waarde": 1.77,
+    "geldig_vanaf": "2026-12-18",
+    "lijst": "2026/243"
    },
    "api_url": "https://economie.fgov.be/sites/default/files/Files/Energy/prices/Officiele-Maximumtarieven-aardolieproducten.pdf",
    "bron": {
@@ -307,8 +307,8 @@
    ],
    "nu": {
     "waarde": 2.066,
-    "geldig_vanaf": "2026-12-17",
-    "lijst": "2026/242"
+    "geldig_vanaf": "2026-12-18",
+    "lijst": "2026/243"
    },
    "api_url": "https://economie.fgov.be/sites/default/files/Files/Energy/prices/Officiele-Maximumtarieven-aardolieproducten.pdf",
    "bron": {
@@ -321,5 +321,5 @@
    }
   }
  ],
- "opgehaald": "2026-12-16T20:25:55+00:00"
+ "opgehaald": "2026-12-17T11:47:00+00:00"
 }
