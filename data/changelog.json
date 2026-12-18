@@ -1,5 +1,171 @@
 [
  {
+  "datum": "2026-12-18T11:27:50+00:00",
+  "herzieningen": [
+   {
+    "indicator": "hernieuwbare_energie",
+    "geo": "EU27_2020",
+    "jaar": 2025,
+    "oud": 26.697,
+    "nieuw": 26.596
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "BE",
+    "jaar": 2014,
+    "oud": 72545.6,
+    "nieuw": 72546.1
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "BE",
+    "jaar": 2015,
+    "oud": 69705.0,
+    "nieuw": 69705.1
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "BE",
+    "jaar": 2017,
+    "oud": 86619.0,
+    "nieuw": 86618.9
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "BE",
+    "jaar": 2018,
+    "oud": 75039.9,
+    "nieuw": 75040.0
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "BE",
+    "jaar": 2020,
+    "oud": 89453.6,
+    "nieuw": 89454.4
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "BE",
+    "jaar": 2021,
+    "oud": 100481.8,
+    "nieuw": 100482.1
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "BE",
+    "jaar": 2022,
+    "oud": 95950.3,
+    "nieuw": 95950.2
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "BE",
+    "jaar": 2023,
+    "oud": 83663.0,
+    "nieuw": 83634.9
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "BE",
+    "jaar": 2024,
+    "oud": 77156.8,
+    "nieuw": 77223.5
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "EU27_2020",
+    "jaar": 2014,
+    "oud": 2861808.899,
+    "nieuw": 2861809.399
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "EU27_2020",
+    "jaar": 2015,
+    "oud": 2907138.969,
+    "nieuw": 2907139.069
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "EU27_2020",
+    "jaar": 2017,
+    "oud": 2960814.484,
+    "nieuw": 2960814.384
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "EU27_2020",
+    "jaar": 2018,
+    "oud": 2944063.512,
+    "nieuw": 2944063.612
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "EU27_2020",
+    "jaar": 2020,
+    "oud": 2790195.199,
+    "nieuw": 2790195.999
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "EU27_2020",
+    "jaar": 2021,
+    "oud": 2916421.977,
+    "nieuw": 2916421.06
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "EU27_2020",
+    "jaar": 2022,
+    "oud": 2823537.224,
+    "nieuw": 2823546.905
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "EU27_2020",
+    "jaar": 2023,
+    "oud": 2760944.629,
+    "nieuw": 2760915.305
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "EU27_2020",
+    "jaar": 2024,
+    "oud": 2828418.29,
+    "nieuw": 2828798.875
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "NL",
+    "jaar": 2021,
+    "oud": 122170.454,
+    "nieuw": 122169.237
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "NL",
+    "jaar": 2022,
+    "oud": 121574.89,
+    "nieuw": 121584.671
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "NL",
+    "jaar": 2023,
+    "oud": 121640.675,
+    "nieuw": 121639.451
+   },
+   {
+    "indicator": "elektriciteit_totaal",
+    "geo": "NL",
+    "jaar": 2024,
+    "oud": 123843.945,
+    "nieuw": 124157.83
+   }
+  ]
+ },
+ {
   "datum": "2026-12-17T11:47:00+00:00",
   "herzieningen": [
    {
