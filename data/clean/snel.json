@@ -996,6 +996,11 @@
      "2026-11",
      -14.7,
      "A"
+    ],
+    [
+     "2026-12",
+     -12.4,
+     "A"
     ]
    ],
    "api_url": "https://nsidisseminate-stat.nbb.be/rest/data/BE2,DF_BUSSURVM,1.0/M.SYNC.BE.A999.S?startPeriod=2019-01&format=csvfile",
@@ -2158,5 +2163,5 @@
    }
   }
  ],
- "opgehaald": "2026-12-18T11:27:50+00:00"
+ "opgehaald": "2026-12-18T16:56:41+00:00"
 }
